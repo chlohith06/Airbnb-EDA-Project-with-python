@@ -77,4 +77,49 @@ This project performs **Exploratory Data Analysis (EDA)** on the **New York City
 
 ---
 
-## 🚀 How to Run the
+## 🚀 How to Run the Project
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/chlohith06/Airbnb-EDA-Project-with-Python.git
+cd Airbnb-EDA-Project-with-Python
+```
+
+### 2. Install Required Libraries
+
+```bash
+pip install pandas numpy matplotlib seaborn jupyter
+```
+
+### 3. Launch the Notebook
+
+```bash
+jupyter notebook "air_bnb (2).ipynb"
+```
+
+Make sure `air_bnb data set.csv` is in the same folder as the notebook.
+
+---
+
+## 📌 Conclusion
+
+This project shows how EDA can be used to understand the Airbnb market in New York City. By applying data cleaning, statistical analysis, and visualization, it highlights pricing differences across boroughs, the dominance of entire-home listings, and the concentration of listings among a small set of hosts.
+
+---
+
+## 🔮 Future Scope
+
+- Build a machine learning model to predict Airbnb prices.
+- Create an interactive dashboard using Streamlit or Power BI.
+- Add interactive map visualizations.
+- Analyze seasonal trends in pricing.
+
+---
+
+## 👨‍💻 Author
+
+**Chinni Lohith**
+
+- GitHub: https://github.com/chlohith06
+- LinkedIn: https://www.linkedin.com/in/chinni-lohith-66b247452
